@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drawing Guessing Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>🎨 Drawing Guessing Game</h1>
+
+    <div class="score-timer-box">
+        <p>⭐ Score: <span id="score">0</span></p>
+        <p>⏳ Time Left: <span id="timer">60</span> sec</p>
+    </div>
+
+    <div class="container">
+
+        <div class="left">
+            <h3>Word: <span id="hiddenWord"></span></h3>
+            <p class="category">Category: <span id="category"></span></p>
+
+            <input type="text" id="guessInput" placeholder="Enter your guess...">
+            <button onclick="checkGuess()">Guess</button>
+
+            <p id="result"></p>
+
+            <button onclick="showHint()">Hint</button>
+            <button onclick="showWord()">Reveal</button>
+
+            <p id="hint"></p>
+        </div>
+
+        <div class="right">
+
+            <canvas id="canvas"></canvas>
+
+            <div class="controls">
+                <label>Brush</label>
+                <input type="range" id="brushSize" min="2" max="20" value="5">
+
+                <label>Color</label>
+                <input type="color" id="colorPicker" value="#000000">
+
+                <button onclick="undo()">Undo</button>
+                <button onclick="clearCanvas()">Clear</button>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
